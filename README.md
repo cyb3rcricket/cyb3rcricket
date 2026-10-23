@@ -4,7 +4,13 @@
 
 I build practical AI tools, test where they help, and help people get comfortable using them. IT support roots. Creative technology still on the workbench.
 
-My background includes troubleshooting, ServiceNow, workflow systems, and a **BS in Information Technology with an AI concentration**. I’m focusing on **AI Enablement / Adoption Specialist** roles centered on useful workflows and employee coaching.
+My background includes troubleshooting, ServiceNow, workflow systems, and a **BS in Information Technology with an AI concentration**. I’m focusing on ServiceNow / ITSM support and platform roles and AI Enablement / Adoption Specialist roles centered on useful workflows and employee coaching.
+
+## IT operations foundation
+
+- **Tier 3 End User Support Expert** at Dollar General since 2020 — 30–50 ServiceNow cases a day across incidents, problems, and knowledge.
+- Beyond casework: I help other agents with troubleshooting and process questions, and I've contributed to agent calibration, certification, and training — including internal training materials and small internal web tools.
+- **ServiceNow Certified System Administrator (CSA) — in progress, exam target November 2026.**
 
 [Portfolio & case studies](https://cyb3rcricket.github.io/cyb3rcricket-site/index.html) · [AI in practice](https://cyb3rcricket.github.io/cyb3rcricket-site/ai-in-practice.html) · [Building in public on X](https://x.com/Cyb3rCricket)
 
@@ -27,7 +33,7 @@ Suggestions need review, applying one doesn’t save it, and drafts aren’t aut
 
 **What I’m learning:** workflow design, human review, model evaluation, structured outputs, and context limits.
 
-*Demo project with fictional data. Source repository is private; the link opens the public case study. Its evaluation is separate from the workplace experience above.*
+*Demo project with fictional data. [Source on GitHub](https://github.com/cyb3rcricket/TinyDesk); the heading link opens the public case study. Its evaluation is separate from the workplace experience above.*
 
 ### 📝 [Cursor for knowledge work](https://cyb3rcricket.github.io/cyb3rcricket-site/writing/beyond-coding-cursor-research-notes-writing.html)
 
@@ -67,12 +73,12 @@ Some useful lessons have come from small failures: a reply that misses one of th
 
 I still love software that has personality.
 
-- **[Commit City](https://github.com/cyb3rcricket/commit-city)** — a GitHub contribution history turned into a 3D city.
-- **[Gravity Well](https://github.com/cyb3rcricket/gravity-well)** — a webpage whose interface gives in to gravity.
-- **[Mutation Microscope](https://github.com/cyb3rcricket/mutation-microscope)** — an interactive visualization for exploring AlphaGenome variant-effect predictions.
-- **[Mutiny Bot](https://github.com/cyb3rcricket/mutiny-bot)** — local AI, scheduling, persistent memory, and permission checks.
-- **[Tennessee Digital Rights Tracker](https://github.com/cyb3rcricket/tennessee-digital-rights-tracker)** — structured civic research with traceable sources.
-- **[Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun)** and **[Y2K Oracle](https://github.com/cyb3rcricket/Y2K-Oracle)** — because software is allowed to be strange.
+- **[Commit City](https://github.com/cyb3rcricket/commit-city)** – a GitHub contribution history turned into a 3D city.
+- **[Gravity Well](https://github.com/cyb3rcricket/gravity-well)** – a webpage whose interface gives in to gravity.
+- **[Mutation Microscope](https://github.com/cyb3rcricket/mutation-microscope)** – an interactive visualization for exploring AlphaGenome variant-effect predictions.
+- **[Mutiny Bot](https://github.com/cyb3rcricket/mutiny-bot)** – local AI, scheduling, persistent memory, and permission checks.
+- **[Tennessee Digital Rights Tracker](https://github.com/cyb3rcricket/tennessee-digital-rights-tracker)** – structured civic research with traceable sources.
+- **[Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun)** and **[Y2K Oracle](https://github.com/cyb3rcricket/Y2K-Oracle)** – because software is allowed to be strange.
 
 ---
 
