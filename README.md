@@ -1,85 +1,101 @@
 # Hey, I’m Cricket.
 
-### AI builder focused on practical workflows, employee coaching, and AI adoption.
+### I turn AI into workflows people can actually use.
 
-I build practical AI tools, test where they help, and help people get comfortable using them. IT support roots. Creative technology still on the workbench.
+I build practical AI tools, test where they help and where they fail, and help people get comfortable using them. My focus is **AI Enablement, Adoption, and Implementation**: finding useful problems, designing workflows around real work, checking the results, and keeping people in control.
 
-My background includes troubleshooting, ServiceNow, workflow systems, and a **BS in Information Technology with an AI concentration**. I’m focusing on ServiceNow / ITSM support and platform roles and AI Enablement / Adoption Specialist roles centered on useful workflows and employee coaching.
+I come from enterprise IT support and workflow systems, and I have a **BS in Information Technology with an AI concentration**. I care less about a flashy first demo than what happens when someone has to rely on the tool on an ordinary Tuesday.
 
-## IT operations foundation
+**[Portfolio & case studies](https://cyb3rcricket.com/)** · **[AI in practice](https://cyb3rcricket.com/ai-in-practice.html)** · [Writing](https://cyb3rcricket.com/writing.html) · [Building in public on X](https://x.com/Cyb3rCricket)
 
-- **Tier 3 End User Support Expert** at Dollar General since 2020 — 30–50 ServiceNow cases a day across incidents, problems, and knowledge.
-- Beyond casework: I help other agents with troubleshooting and process questions, and I've contributed to agent calibration, certification, and training — including internal training materials and small internal web tools.
-- **ServiceNow Certified System Administrator (CSA) — in progress, exam target November 2026.**
+## AI in practice: helping coworkers use it
 
-[Portfolio & case studies](https://cyb3rcricket.github.io/cyb3rcricket-site/index.html) · [AI in practice](https://cyb3rcricket.github.io/cyb3rcricket-site/ai-in-practice.html) · [Building in public on X](https://x.com/Cyb3rCricket)
+At work, I configured two Microsoft 365 Copilot agents around tasks support employees already do:
 
-## Helping people use AI
+- **Response templates:** an agent uses existing SharePoint documents to suggest a relevant template or a draft response. The employee reviews and edits the result before sending anything.
+- **Ticket categories:** an agent uses an Excel category list in SharePoint to suggest a ServiceNow category. The employee makes the final selection in ServiceNow.
 
-- **Useful workflows:** configured Copilot agents to suggest response templates and ServiceNow categories from SharePoint knowledge sources, with people reviewing responses and choosing categories manually.
-- **Testing and refinement:** revised instructions and retested the same examples, checking whether answers addressed the problem and avoided invented facts.
-- **Employee coaching:** demonstrated the agents, guided hands-on practice, and taught coworkers to check relevant knowledge-base articles and procedures when unsure.
-- **Clear instructions:** directed, reviewed, and edited AI-assisted instructional materials for employees.
+The interesting work wasn't just getting an answer out of a model. It was making the workflow useful and understandable:
 
-Coworkers reported saving time and effort and continued using the agents. These are qualitative observations, not measured accuracy or productivity gains. [Read the anonymous practice notes →](https://cyb3rcricket.github.io/cyb3rcricket-site/ai-in-practice.html)
+- Retesting difficult customer emails after changing instructions, especially mixed-issue requests and cases where the answer could invent details.
+- Showing coworkers how to use the agents, walking through examples, and explaining when to check knowledge articles and procedures.
+- Directing, reviewing, and editing two AI-assisted instructional guides that were distributed to employees after manager approval.
+- Updating the agents' source material when response templates changed.
 
-## Projects and field notes
+Some coworkers reported saving time and continued using the agents. **That's qualitative feedback, not a measured accuracy rate, adoption percentage, or productivity gain.** The agents make suggestions; they don't automatically update tickets or send messages.
 
-### 🎫 [TinyDesk](https://cyb3rcricket.github.io/cyb3rcricket-site/tinydesk.html)
+[Read the anonymized workplace case notes →](https://cyb3rcricket.com/ai-in-practice.html)
 
-A help desk demo with a working ticket queue, activity history, and AI summaries, category suggestions, and editable reply drafts. It explores where assistance belongs in a support workflow and what the person still needs to check.
+## Selected builds
 
-Suggestions need review, applying one doesn’t save it, and drafts aren’t automatically sent. A small twelve-ticket evaluation with fictional data checks usefulness, factual errors, repeated questions, and unsupported commitments.
+### 🎫 [TinyDesk — AI inside a support workflow](https://cyb3rcricket.com/tinydesk.html)
 
-**What I’m learning:** workflow design, human review, model evaluation, structured outputs, and context limits.
+A fictional help desk with a ticket queue, history, AI summaries, category suggestions, and editable reply drafts. The technician reviews suggestions and controls what gets saved.
 
-*Demo project with fictional data. [Source on GitHub](https://github.com/cyb3rcricket/TinyDesk); the heading link opens the public case study. Its evaluation is separate from the workplace experience above.*
+I used a small **12-ticket evaluation** to examine usefulness, factual mistakes, repeated questions, unsupported commitments, response time, and cost. It's evidence about this demo, not a general model accuracy claim.
 
-### 📝 [Cursor for knowledge work](https://cyb3rcricket.github.io/cyb3rcricket-site/writing/beyond-coding-cursor-research-notes-writing.html)
+**Shows:** workflow design · human review · evaluation · local/cloud model tradeoffs  
+[Source on GitHub](https://github.com/cyb3rcricket/TinyDesk)
 
-Field notes on using Cursor for research, connected notes, transcripts, and writing, including how to review an AI edit. A practical explanation of work people can do with an AI tool.
+### 🦗 [Cricket Mode — repeatable behavior for AI agents](https://cyb3rcricket.com/cricket-mode.html)
 
-[Related experiments on GitHub](https://github.com/cyb3rcricket/cursor-experiments)
+A portable set of commands for AI coding agents across Codex, Cursor, and Antigravity. It asks agents to define scope, challenge their work, show verification evidence, and explain what they did.
 
-### 🧠 [TinyTalk](https://github.com/cyb3rcricket/TinyTalk)
+The project separates written instructions, scripted checks, and observed live sessions instead of treating them as the same proof.
 
-An assistant exploring current facts, historical conversations, and source provenance. It separates identity instructions, recent context, saved facts, and historical memories, with Ollama or Grok using the same memory system.
+**Shows:** guardrails · scope control · verification · multi-tool consistency  
+[Source on GitHub](https://github.com/cyb3rcricket/cricket-mode)
 
-**What I’m learning:** retrieval, persistent memory, failure recovery, and explaining which stored sources an answer used.
+### 🧠 [TinyTalk — when AI memory changes](https://cyb3rcricket.com/tinytalk.html)
 
-### 🦗 [Cricket Mode](https://github.com/cyb3rcricket/cricket-mode)
+A local assistant experiment that separates current facts, previous values, recent conversation, and historical memory. It explores what happens when old information competes with something a person explicitly corrected.
 
-A portable behavior layer for AI coding agents: focused commands for setting scope, challenging assumptions, asking for evidence, and understanding results across tools.
+**Shows:** memory reliability · provenance · retrieval boundaries · failure recovery  
+[Source on GitHub](https://github.com/cyb3rcricket/TinyTalk)
 
-**What I’m learning:** repeatable instructions, clear boundaries, and documenting what checks actually prove.
+### 📚 [LoreMasterBot — answers grounded in structured data](https://cyb3rcricket.com/loremasterbot.html)
 
-## How I work
+A game companion that retrieves information through Blizzard's API instead of assuming the model remembers the right facts. Local and cloud models use the same tool-calling workflow, with tests for routing and failure handling.
 
-I start with the task and look at what the tool actually produces. What helps? What breaks? What needs correcting before someone uses it?
+**Shows:** tool calling · API integration · grounded answers · error handling  
+[Source on GitHub](https://github.com/cyb3rcricket/LoreMasterBot)
 
-I use AI coding tools as collaborators while learning to follow the code, explain the decisions, and investigate failures. I use AI to help draft instructional material, too, then review and edit it for the people who will read it.
+## How I approach implementation
 
-Some useful lessons have come from small failures: a reply that misses one of the customer’s issues, an old memory treated as a current fact, or a request too large for a local model’s context. Those deserve clear explanations.
+I start with the work, not the model.
 
-## Tools I’m working with
+1. **Find a useful problem.** What is taking time, causing confusion, or getting done inconsistently?
+2. **Use the right context.** Ground the workflow in the documents, procedures, or structured data people already depend on.
+3. **Test the ugly cases.** Ambiguous requests, missing facts, stale information, and confident answers that shouldn't be confident.
+4. **Keep the human in the loop.** Make suggestions inspectable, editable, and easy to reject.
+5. **Teach the check.** Adoption includes knowing when the tool is wrong or when to consult the source.
+6. **Measure what changed.** Where possible, compare outcomes and correction effort instead of calling a good-looking demo a success.
 
-**Workplace AI and knowledge sources:** Microsoft 365 Copilot · Copilot agents · SharePoint · Excel · ServiceNow
+I'm still learning and testing these habits in public. The failures are often the most useful part.
 
-**Personal AI projects:** Python · FastAPI · Ollama · xAI API · structured outputs · memory and retrieval
+## Background and tools
 
-**Web and project tools:** HTML · CSS · JavaScript · TypeScript · React · Three.js · SQLite · Git · GitHub
+- **Enterprise IT:** Tier 3 end-user support since 2020, with ServiceNow incidents, problems, knowledge, troubleshooting, and peer guidance. This is the foundation I bring into AI work, not the main pitch of this profile.
+- **Workplace AI:** Microsoft 365 Copilot · Copilot agents · SharePoint · Excel · ServiceNow
+- **AI prototypes:** Python · FastAPI · Ollama · xAI API · structured outputs · retrieval and memory
+- **Web and project tools:** JavaScript · TypeScript · React · HTML/CSS · Three.js · SQLite · Git · GitHub
+
+## Writing and field notes
+
+- [“Could AI Do This?” Is the Wrong First Question](https://cyb3rcricket.com/writing/could-ai-do-this.html) — starting with the actual problem, not the available AI.
+- [Beyond Coding: Cursor for Research, Notes, and Writing](https://cyb3rcricket.com/writing/beyond-coding-cursor-research-notes-writing.html) — connected knowledge work and reviewing AI edits.
+- [I Changed My Mind. Did My AI?](https://cyb3rcricket.com/writing/i-changed-my-mind-did-my-ai.html) — what it takes for an AI system to handle a corrected fact.
 
 ## Creative technology and the lab
 
-I still love software that has personality.
+I still love software that has personality. The weird stuff stays on the workbench.
 
-- **[Commit City](https://github.com/cyb3rcricket/commit-city)** – a GitHub contribution history turned into a 3D city.
-- **[Gravity Well](https://github.com/cyb3rcricket/gravity-well)** – a webpage whose interface gives in to gravity.
-- **[Mutation Microscope](https://github.com/cyb3rcricket/mutation-microscope)** – an interactive visualization for exploring AlphaGenome variant-effect predictions.
-- **[Mutiny Bot](https://github.com/cyb3rcricket/mutiny-bot)** – local AI, scheduling, persistent memory, and permission checks.
-- **[Tennessee Digital Rights Tracker](https://github.com/cyb3rcricket/tennessee-digital-rights-tracker)** – structured civic research with traceable sources.
-- **[Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun)** and **[Y2K Oracle](https://github.com/cyb3rcricket/Y2K-Oracle)** – because software is allowed to be strange.
+- [Commit City](https://github.com/cyb3rcricket/commit-city) — GitHub contribution history turned into a 3D city.
+- [Mutation Microscope](https://github.com/cyb3rcricket/mutation-microscope) — exploring genomic variant-effect predictions and what the visualized data actually supports.
+- [Gravity Well](https://github.com/cyb3rcricket/gravity-well), [Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun), and [Y2K Oracle](https://github.com/cyb3rcricket/Y2K-Oracle) — because software is allowed to be strange.
 
 ---
 
-### Build useful things. Build weird things. Help people use them.
+**Build useful things. Build weird things. Help people use them.**
+
+[cyb3rcricket.com](https://cyb3rcricket.com/) · [Contact me](mailto:cyb3rcricket@proton.me) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
