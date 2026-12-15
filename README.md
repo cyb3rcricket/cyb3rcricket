@@ -1,10 +1,10 @@
 # Hey, I’m Cricket.
 
-### I turn AI into workflows people can actually use.
+### I like figuring out why things stop working.
 
-I build practical AI tools, test where they help and where they fail, and help people get comfortable using them. My focus is **AI Enablement, Adoption, and Implementation**: finding useful problems, designing workflows around real work, checking the results, and keeping people in control.
+I come from enterprise IT support. When a ticket starts with “it worked yesterday,” I want to know what changed. I follow the clues across systems, test what I can reproduce, and write down what I found so the next person doesn’t have to start from scratch.
 
-I come from enterprise IT support and workflow systems, and I have a **BS in Information Technology with an AI concentration**. I care less about a flashy first demo than what happens when someone has to rely on the tool on an ordinary Tuesday.
+The projects here are where I try those ideas out. TinyDesk is a fictional help desk I built to see where AI suggestions help a technician and where they get things wrong. OpenStation is an internet radio player that keeps your saved stations handy even when the station directory is down. And sometimes I just want to make a browser sound like it’s dialing up again.
 
 **[Cricket’s Test Bench](https://www.cyb3rcricket.com/)** · [Building in public on X](https://x.com/Cyb3rCricket)
 
