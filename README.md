@@ -6,7 +6,7 @@ I build practical AI tools, test where they help and where they fail, and help p
 
 I come from enterprise IT support and workflow systems, and I have a **BS in Information Technology with an AI concentration**. I care less about a flashy first demo than what happens when someone has to rely on the tool on an ordinary Tuesday.
 
-**[Portfolio & case studies](https://cyb3rcricket.com/)** · **[AI in practice](https://cyb3rcricket.com/ai-in-practice.html)** · [Writing](https://cyb3rcricket.com/writing.html) · [Building in public on X](https://x.com/Cyb3rCricket)
+**[Cricket’s Test Bench](https://www.cyb3rcricket.com/)** · [Building in public on X](https://x.com/Cyb3rCricket)
 
 ## AI in practice: helping coworkers use it
 
@@ -24,41 +24,35 @@ The interesting work wasn't just getting an answer out of a model. It was making
 
 Some coworkers reported saving time and continued using the agents. **That's qualitative feedback, not a measured accuracy rate, adoption percentage, or productivity gain.** The agents make suggestions; they don't automatically update tickets or send messages.
 
-[Read the anonymized workplace case notes →](https://cyb3rcricket.com/ai-in-practice.html)
-
 ## Selected builds
 
-### 🎫 [TinyDesk — AI inside a support workflow](https://cyb3rcricket.com/tinydesk.html)
+### 🎫 [TinyDesk — AI inside a support workflow](https://github.com/cyb3rcricket/TinyDesk)
 
 A fictional help desk with a ticket queue, history, AI summaries, category suggestions, and editable reply drafts. The technician reviews suggestions and controls what gets saved.
 
 I used a small **12-ticket evaluation** to examine usefulness, factual mistakes, repeated questions, unsupported commitments, response time, and cost. It's evidence about this demo, not a general model accuracy claim.
 
-**Shows:** workflow design · human review · evaluation · local/cloud model tradeoffs  
-[Source on GitHub](https://github.com/cyb3rcricket/TinyDesk)
+**Shows:** workflow design · human review · evaluation · local/cloud model tradeoffs
 
-### 🦗 [Cricket Mode — repeatable behavior for AI agents](https://cyb3rcricket.com/cricket-mode.html)
+### 🦗 [Cricket Mode — repeatable behavior for AI agents](https://github.com/cyb3rcricket/cricket-mode)
 
 A portable set of commands for AI coding agents across Codex, Cursor, and Antigravity. It asks agents to define scope, challenge their work, show verification evidence, and explain what they did.
 
 The project separates written instructions, scripted checks, and observed live sessions instead of treating them as the same proof.
 
-**Shows:** guardrails · scope control · verification · multi-tool consistency  
-[Source on GitHub](https://github.com/cyb3rcricket/cricket-mode)
+**Shows:** guardrails · scope control · verification · multi-tool consistency
 
-### 🧠 [TinyTalk — when AI memory changes](https://cyb3rcricket.com/tinytalk.html)
+### 🧠 [TinyTalk — when AI memory changes](https://github.com/cyb3rcricket/TinyTalk)
 
 A local assistant experiment that separates current facts, previous values, recent conversation, and historical memory. It explores what happens when old information competes with something a person explicitly corrected.
 
-**Shows:** memory reliability · provenance · retrieval boundaries · failure recovery  
-[Source on GitHub](https://github.com/cyb3rcricket/TinyTalk)
+**Shows:** memory reliability · provenance · retrieval boundaries · failure recovery
 
-### 📚 [LoreMasterBot — answers grounded in structured data](https://cyb3rcricket.com/loremasterbot.html)
+### 📚 [LoreMasterBot — answers grounded in structured data](https://github.com/cyb3rcricket/LoreMasterBot)
 
 A game companion that retrieves information through Blizzard's API instead of assuming the model remembers the right facts. Local and cloud models use the same tool-calling workflow, with tests for routing and failure handling.
 
-**Shows:** tool calling · API integration · grounded answers · error handling  
-[Source on GitHub](https://github.com/cyb3rcricket/LoreMasterBot)
+**Shows:** tool calling · API integration · grounded answers · error handling
 
 ## How I approach implementation
 
@@ -80,22 +74,16 @@ I'm still learning and testing these habits in public. The failures are often th
 - **AI prototypes:** Python · FastAPI · Ollama · xAI API · structured outputs · retrieval and memory
 - **Web and project tools:** JavaScript · TypeScript · React · HTML/CSS · Three.js · SQLite · Git · GitHub
 
-## Writing and field notes
-
-- [“Could AI Do This?” Is the Wrong First Question](https://cyb3rcricket.com/writing/could-ai-do-this.html) — starting with the actual problem, not the available AI.
-- [Beyond Coding: Cursor for Research, Notes, and Writing](https://cyb3rcricket.com/writing/beyond-coding-cursor-research-notes-writing.html) — connected knowledge work and reviewing AI edits.
-- [I Changed My Mind. Did My AI?](https://cyb3rcricket.com/writing/i-changed-my-mind-did-my-ai.html) — what it takes for an AI system to handle a corrected fact.
-
 ## Creative technology and the lab
 
 I still love software that has personality. The weird stuff stays on the workbench.
 
 - [Commit City](https://github.com/cyb3rcricket/commit-city) — GitHub contribution history turned into a 3D city.
 - [Mutation Microscope](https://github.com/cyb3rcricket/mutation-microscope) — exploring genomic variant-effect predictions and what the visualized data actually supports.
-- [Gravity Well](https://github.com/cyb3rcricket/gravity-well), [Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun), and [Y2K Oracle](https://github.com/cyb3rcricket/Y2K-Oracle) — because software is allowed to be strange.
+- [Gravity Well](https://github.com/cyb3rcricket/gravity-well), [Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun), and [Y2K Aesthetic](https://github.com/cyb3rcricket/Y2k-Aesthetic) — because software is allowed to be strange.
 
 ---
 
 **Build useful things. Build weird things. Help people use them.**
 
-[cyb3rcricket.com](https://cyb3rcricket.com/) · [Contact me](mailto:cyb3rcricket@proton.me) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
+[Cricket’s Test Bench](https://www.cyb3rcricket.com/) · [Contact me](mailto:cyb3rcricket@proton.me) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
