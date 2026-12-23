@@ -1,89 +1,56 @@
-# Hey, I’m Cricket.
+# Hey, I'm Cricket. 👋
 
-### I like figuring out why things stop working.
+I'm Tommy Chapman, an enterprise IT support specialist with a particular interest in application troubleshooting, service management, and figuring out why something that worked yesterday suddenly doesn't.
 
-I come from enterprise IT support. When a ticket starts with “it worked yesterday,” I want to know what changed. I follow the clues across systems, test what I can reproduce, and write down what I found so the next person doesn’t have to start from scratch.
+I've spent more than six years working in Tier 3 support. Outside of work, I build things to satisfy my curiosity, solve problems, and occasionally recreate experiences that probably should have stayed in 1999.
 
-The projects here are where I try those ideas out. TinyDesk is a fictional help desk I built to see where AI suggestions help a technician and where they get things wrong. OpenStation is an internet radio player that keeps your saved stations handy even when the station directory is down. And sometimes I just want to make a browser sound like it’s dialing up again.
+I'm particularly interested in practical AI, Linux, human-centered technology, and software with a little personality.
 
-**[Cricket’s Test Bench](https://www.cyb3rcricket.com/)** · [Building in public on X](https://x.com/Cyb3rCricket)
+**[Professional portfolio](https://tommychapman.dev/)** · **[Résumé](https://tommychapman.dev/resume.html)** · **[Cricket's Test Bench](https://www.cyb3rcricket.com/)**
 
-## AI in practice: helping coworkers use it
+## What I do professionally
 
-At work, I configured two Microsoft 365 Copilot agents around tasks support employees already do:
+I'm a Tier 3 End User Support Specialist, in enterprise support since 2020, with 3+ years of daily operational work in ServiceNow CSM. Most of my day is cross-system investigation: comparing what a customer reports with what account, order, and transaction records actually show, documenting what I've ruled out, and working with developers and specialized teams through escalations.
 
-- **Response templates:** an agent uses existing SharePoint documents to suggest a relevant template or a draft response. The employee reviews and edits the result before sending anything.
-- **Ticket categories:** an agent uses an Excel category list in SharePoint to suggest a ServiceNow category. The employee makes the final selection in ServiceNow.
+That work also includes consumer-record data-quality corrections, coaching and training agents, quality calibration, and flagging gaps in the guides we rely on.
 
-The interesting work wasn't just getting an answer out of a model. It was making the workflow useful and understandable:
+On the AI side, I configured two practical Copilot agents for tasks support staff already do — one suggests response templates from SharePoint documents, the other suggests ServiceNow ticket categories from a reference list. People review every suggestion and make the final call; nothing updates a ticket or sends a message automatically. I also directed and reviewed two manager-approved instructional guides on using workplace AI.
 
-- Retesting difficult customer emails after changing instructions, especially mixed-issue requests and cases where the answer could invent details.
-- Showing coworkers how to use the agents, walking through examples, and explaining when to check knowledge articles and procedures.
-- Directing, reviewing, and editing two AI-assisted instructional guides that were distributed to employees after manager approval.
-- Updating the agents' source material when response templates changed.
+More detail: [how I investigate ServiceNow cases](https://tommychapman.dev/servicenow.html) · [the workplace Copilot pilot](https://tommychapman.dev/workflow-pilot.html)
 
-Some coworkers reported saving time and continued using the agents. **That's qualitative feedback, not a measured accuracy rate, adoption percentage, or productivity gain.** The agents make suggestions; they don't automatically update tickets or send messages.
+I hold a B.S. in Information Technology with an Artificial Intelligence specialization.
 
-## Selected builds
+## Selected projects
 
-### 🎫 [TinyDesk — AI inside a support workflow](https://github.com/cyb3rcricket/TinyDesk)
+**[TinyDesk](https://github.com/cyb3rcricket/TinyDesk)** — A fictional help desk exploring how AI-generated suggestions can support technicians while preserving human judgment. The AI summarizes, suggests a category, and drafts a reply; the technician decides what gets saved. ([Case study](https://tommychapman.dev/tinydesk.html))
 
-A fictional help desk with a ticket queue, history, AI summaries, category suggestions, and editable reply drafts. The technician reviews suggestions and controls what gets saved.
+**[Pulse X](https://github.com/cyb3rcricket/pulse-x)** — A Linux system monitor (currently v1.0.0-beta.1) exploring resource usage, local system information, troubleshooting, and verification, in an early-2000s-inspired interface. ([Case study](https://tommychapman.dev/pulse-x.html))
 
-I used a small **12-ticket evaluation** to examine usefulness, factual mistakes, repeated questions, unsupported commitments, response time, and cost. It's evidence about this demo, not a general model accuracy claim.
+**[Cricket Mode](https://github.com/cyb3rcricket/cricket-mode)** — Reusable AI coding assistant commands focused on evidence, verification, and challenging assumptions. The Codex, Cursor, and Antigravity adapters are verified and live-validated for explicit commands; the Claude Code adapter is verified, with live validation pending. ([Case study](https://tommychapman.dev/cricket-mode.html))
 
-**Shows:** workflow design · human review · evaluation · local/cloud model tradeoffs
+**[LoreMasterBot](https://github.com/cyb3rcricket/LoreMasterBot)** — A World of Warcraft companion that started as a college project and grew into a terminal and browser experiment using Python, official Blizzard APIs, and AI-assisted information retrieval. It answers from structured game data rather than model memory. ([Case study](https://tommychapman.dev/loremasterbot.html))
 
-### 🦗 [Cricket Mode — repeatable behavior for AI agents](https://github.com/cyb3rcricket/cricket-mode)
+**[TinyTalk](https://github.com/cyb3rcricket/TinyTalk)** — A local experiment exploring how an AI assistant handles remembered information, corrections, and historical facts, keeping identity, current facts, and older conversation separate, with source provenance. ([Case study](https://tommychapman.dev/tinytalk.html))
 
-A portable set of commands for AI coding agents across Codex, Cursor, and Antigravity. It asks agents to define scope, challenge their work, show verification evidence, and explain what they did.
+**[OpenStation](https://github.com/cyb3rcricket/OpenStation)** — A local-first desktop internet radio player for Windows and macOS. Saved stations stay available even when the station directory is offline — no account, app analytics, or cloud sync.
 
-The project separates written instructions, scripted checks, and observed live sessions instead of treating them as the same proof.
+## How I build and learn
 
-**Shows:** guardrails · scope control · verification · multi-tool consistency
+I use AI-assisted development extensively in my personal projects. I decide what I want to build, work through requirements, test behavior, and investigate problems along the way. Some projects involve considerably more AI-generated code than others, and I'm continually learning from the process.
 
-### 🧠 [TinyTalk — when AI memory changes](https://github.com/cyb3rcricket/TinyTalk)
+The technologies in these repositories — Python, JavaScript, Flutter, Three.js — are tools I've built real things with in personal projects, not a claim of professional software engineering proficiency.
 
-A local assistant experiment that separates current facts, previous values, recent conversation, and historical memory. It explores what happens when old information competes with something a person explicitly corrected.
+## Creative technology and retro experiments
 
-**Shows:** memory reliability · provenance · retrieval boundaries · failure recovery
-
-### 📚 [LoreMasterBot — answers grounded in structured data](https://github.com/cyb3rcricket/LoreMasterBot)
-
-A game companion that retrieves information through Blizzard's API instead of assuming the model remembers the right facts. Local and cloud models use the same tool-calling workflow, with tests for routing and failure handling.
-
-**Shows:** tool calling · API integration · grounded answers · error handling
-
-## How I approach implementation
-
-I start with the work, not the model.
-
-1. **Find a useful problem.** What is taking time, causing confusion, or getting done inconsistently?
-2. **Use the right context.** Ground the workflow in the documents, procedures, or structured data people already depend on.
-3. **Test the ugly cases.** Ambiguous requests, missing facts, stale information, and confident answers that shouldn't be confident.
-4. **Keep the human in the loop.** Make suggestions inspectable, editable, and easy to reject.
-5. **Teach the check.** Adoption includes knowing when the tool is wrong or when to consult the source.
-6. **Measure what changed.** Where possible, compare outcomes and correction effort instead of calling a good-looking demo a success.
-
-I'm still learning and testing these habits in public. The failures are often the most useful part.
-
-## Background and tools
-
-- **Enterprise IT:** Tier 3 end-user support since 2020, with ServiceNow incidents, problems, knowledge, troubleshooting, and peer guidance. This is the foundation I bring into AI work, not the main pitch of this profile.
-- **Workplace AI:** Microsoft 365 Copilot · Copilot agents · SharePoint · Excel · ServiceNow
-- **AI prototypes:** Python · FastAPI · Ollama · xAI API · structured outputs · retrieval and memory
-- **Web and project tools:** JavaScript · TypeScript · React · HTML/CSS · Three.js · SQLite · Git · GitHub
-
-## Creative technology and the lab
-
-I still love software that has personality. The weird stuff stays on the workbench.
+Some of the workbench is just because it was fun:
 
 - [Commit City](https://github.com/cyb3rcricket/commit-city) — GitHub contribution history turned into a 3D city.
-- [Mutation Microscope](https://github.com/cyb3rcricket/mutation-microscope) — exploring genomic variant-effect predictions and what the visualized data actually supports.
-- [Gravity Well](https://github.com/cyb3rcricket/gravity-well), [Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun), and [Y2K Aesthetic](https://github.com/cyb3rcricket/Y2k-Aesthetic) — because software is allowed to be strange.
+- [Gravity Well](https://github.com/cyb3rcricket/gravity-well) — a quiet web page whose cards become gravitational bodies.
+- [Dial-Up Fun](https://github.com/cyb3rcricket/dial-up-fun) — a browser recreation of an AOL-era dial-up sign-on, handshake noise included.
+- [Y2K Aesthetic](https://github.com/cyb3rcricket/Y2k-Aesthetic) — a refreshed turn-of-the-millennium web design experiment.
 
 ---
 
 **Build useful things. Build weird things. Help people use them.**
 
-[Cricket’s Test Bench](https://www.cyb3rcricket.com/) · [Contact me](mailto:cyb3rcricket@proton.me) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
+[Portfolio](https://tommychapman.dev/) · [Cricket's Test Bench](https://www.cyb3rcricket.com/) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
