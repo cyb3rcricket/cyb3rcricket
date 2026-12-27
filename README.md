@@ -54,6 +54,28 @@ A game companion that retrieves information through Blizzard's API instead of as
 
 **Shows:** tool calling · API integration · grounded answers · error handling
 
+## Evidence and research
+
+Three longer projects where the main work was checking claims against primary sources and writing down what the evidence actually supports. Each one has a full case study on my portfolio site.
+
+### 📋 [Tennessee Digital Rights Tracker](https://tommychapman.dev/tennessee-tracker.html)
+
+Source-first explanations of Tennessee policies affecting privacy, surveillance, health data, and online identity, built by reading the actual bills, documents, and court records instead of summaries of them. [Code](https://github.com/cyb3rcricket/tennessee-digital-rights-tracker)
+
+**Shows:** primary-source verification · documentation · Python workflows
+
+### 🗄️ [Deadnames in the Database](https://tommychapman.dev/deadnames-in-the-database.html)
+
+A research project examining how healthcare computer systems can deadname transgender patients, and what technical and workflow changes could help prevent it. [Code](https://github.com/cyb3rcricket/deadnames-in-the-database)
+
+**Shows:** data quality · record matching · workflow analysis
+
+### 🔬 [GAHT TrialScope](https://tommychapman.dev/gaht-trialscope.html)
+
+A reproducible snapshot of registered gender-affirming hormone therapy research, screened from public ClinicalTrials.gov data. The clearly ineligible records are a validated sample, not individually hand-checked — the case study keeps that label honest. [Code](https://github.com/cyb3rcricket/gaht-trialscope)
+
+**Shows:** evidence screening · reproducible data work · honest limits
+
 ## How I approach implementation
 
 I start with the work, not the model.
