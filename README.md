@@ -36,7 +36,7 @@ I used a small **12-ticket evaluation** to examine usefulness, factual mistakes,
 
 ### 🦗 [Cricket Mode — repeatable behavior for AI agents](https://github.com/cyb3rcricket/cricket-mode)
 
-A portable set of commands for AI coding agents across Codex, Cursor, and Antigravity. It asks agents to define scope, challenge their work, show verification evidence, and explain what they did.
+A portable set of commands for AI coding agents across Codex, Cursor, Antigravity, and Claude Code. It asks agents to define scope, challenge their work, show verification evidence, and explain what they did.
 
 The project separates written instructions, scripted checks, and observed live sessions instead of treating them as the same proof.
 
