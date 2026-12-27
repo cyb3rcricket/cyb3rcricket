@@ -6,11 +6,11 @@ I come from enterprise IT support. When a ticket starts with “it worked yester
 
 The projects here are where I try those ideas out. TinyDesk is a fictional help desk I built to see where AI suggestions help a technician and where they get things wrong. OpenStation is an internet radio player that keeps your saved stations handy even when the station directory is down. And sometimes I just want to make a browser sound like it’s dialing up again.
 
-**[Cricket’s Test Bench](https://www.cyb3rcricket.com/)** · [Building in public on X](https://x.com/Cyb3rCricket)
+[Portfolio](https://tommychapman.dev/) · [Résumé](https://tommychapman.dev/resume.html) · [Cricket’s Test Bench](https://www.cyb3rcricket.com/) · [Building in public on X](https://x.com/Cyb3rCricket)
 
 ## AI in practice: helping coworkers use it
 
-At work, I configured two Microsoft 365 Copilot agents around tasks support employees already do:
+In a small, self-initiated side effort at work, I set up two Microsoft 365 Copilot agents for tasks a few coworkers and I already do:
 
 - **Response templates:** an agent uses existing SharePoint documents to suggest a relevant template or a draft response. The employee reviews and edits the result before sending anything.
 - **Ticket categories:** an agent uses an Excel category list in SharePoint to suggest a ServiceNow category. The employee makes the final selection in ServiceNow.
@@ -91,10 +91,10 @@ I'm still learning and testing these habits in public. The failures are often th
 
 ## Background and tools
 
-- **Enterprise IT:** Tier 3 end-user support since 2020, with ServiceNow incidents, problems, knowledge, troubleshooting, and peer guidance. This is the foundation I bring into AI work, not the main pitch of this profile.
+- **Enterprise IT:** Tier 3 end-user support since 2020, working daily in ServiceNow CSM on incidents, problems, knowledge articles, troubleshooting, and peer coaching. That day-to-day work is where most of my project ideas start.
 - **Workplace AI:** Microsoft 365 Copilot · Copilot agents · SharePoint · Excel · ServiceNow
 - **AI prototypes:** Python · FastAPI · Ollama · xAI API · structured outputs · retrieval and memory
-- **Web and project tools:** JavaScript · TypeScript · React · HTML/CSS · Three.js · SQLite · Git · GitHub
+- **Web and project tools:** JavaScript · TypeScript · React · HTML/CSS · Three.js · SQL · SQLite · Git · GitHub
 
 ## Creative technology and the lab
 
@@ -108,4 +108,4 @@ I still love software that has personality. The weird stuff stays on the workben
 
 **Build useful things. Build weird things. Help people use them.**
 
-[Cricket’s Test Bench](https://www.cyb3rcricket.com/) · [Contact me](mailto:cyb3rcricket@proton.me) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
+[Portfolio](https://tommychapman.dev/) · [Résumé](https://tommychapman.dev/resume.html) · [Cricket’s Test Bench](https://www.cyb3rcricket.com/) · [Contact me](mailto:cyb3rcricket@proton.me) · [@Cyb3rCricket on X](https://x.com/Cyb3rCricket)
